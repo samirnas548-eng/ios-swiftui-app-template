@@ -43,6 +43,8 @@ targets:
         INFOPLIST_KEY_CFBundleDisplayName: "AppName"
         INFOPLIST_KEY_UILaunchScreen_Generation: "YES"
         INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown"
+        INFOPLIST_KEY_NSAppTransportSecurity_NSAllowsArbitraryLoads: "YES"
+
 
   AppNameTests:
     type: bundle.unit-test
